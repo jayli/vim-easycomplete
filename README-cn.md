@@ -71,10 +71,10 @@ vim.g.easycomplete_tabnine_enable = 1
 vim.g.easycomplete_tabnine_suggestion = 0
 -- 使用 Nerdfont，默认值 0
 vim.g.easycomplete_nerd_font = 1
--- Add window border for pum, default is 1 (for nvim 0.11 or higher)
--- 窗口边框，默认值 1，只支持 nvim 0.11 及更高版本
+-- Add window border for pum, default is 0 (for nvim 0.11 or higher)
+-- 窗口边框，默认值 0，只支持 nvim 0.11 及更高版本
 vim.g.easycomplete_winborder = 1
--- 匹配项格式, 默认值 {"abbr", "kind", "menu"}
+-- 匹配项格式, 默认值 {"kind", "abbr", "menu"}
 vim.g.easycomplete_pum_format = {"kind", "abbr", "menu"}
 -- 最常用的 keymap 配置
 vim.keymap.set('n', 'gr', ':EasyCompleteReference<CR>')
@@ -115,9 +115,9 @@ let g:easycomplete_tabnine_suggestion = 0
 " Using nerdfont for lsp icons, default is 0
 " 使用 Nerdfont，默认值 0
 let g:easycomplete_nerd_font = 1
-" 窗口边框，默认值 1，（只支持 nvim 0.11 及更高版本）
+" 窗口边框，默认值 0，（只支持 nvim 0.11 及更高版本）
 let g:easycomplete_winborder = 1
-" 匹配项格式，默认值 ["abbr", "kind", "menu"]
+" 匹配项格式，默认值 ["kind", "abbr", "menu"]
 let g:easycomplete_pum_format = ["kind", "abbr", "menu"]
 " 最常用的 keymap 配置
 noremap gr :EasyCompleteReference<CR>
@@ -209,13 +209,13 @@ let g:easycomplete_cmdline = 1
 | `g:easycomplete_diagnostics_enable`  | 1             | 启用语法检查                                                |
 | `g:easycomplete_signature_enable`    | 1             | 启用函数参数说明提醒                                        |
 | `g:easycomplete_diagnostics_hover`   | 1             | 光标停住所在行显示错误提醒                                  |
-| `g:easycomplete_winborder`           | 1             | 窗口边框 (支持 nvim 0.11 和更高版本)                        |
-| `g:easycomplete_pum_border_style`    | `"rounded"`   | Pum 边框样式                                                |
+| `g:easycomplete_winborder`           | 0             | 窗口边框 (支持 nvim 0.11 和更高版本)                        |
+| `g:easycomplete_pum_border_style`    | `"single"`    | Pum 边框样式                                                |
 | `g:easycomplete_info_border_style`   | `"single"`    | 辅助信息边框样式                                            |
-| `g:easycomplete_ghost_text`          | 1             | 幽灵文本                                                    |
+| `g:easycomplete_ghost_text`          | 1 (nvim) / 0 (vim) | 幽灵文本                                              |
 | `g:easycomplete_pum_maxheight`       | 20            | 补全窗口最大高度                                            |
 | `g:easycomplete_pum_fix_width`       | 1             | pum 窗口是否固定宽度                                        |
-| `g:easycomplete_pum_format`          | `["abbr", "kind", "menu"]`| 匹配项格式                                      |
+| `g:easycomplete_pum_format`          | `["kind", "abbr", "menu"]`| 匹配项格式                                      |
 | `g:easycomplete_menu_abbr`           | 0             | 匹配菜单里menu字段是否显示简写，否则显示全称                |
 | `g:easycomplete_custom_snippet`      | `""`          | 自定义 snippets 路径                                        |
 | `g:easycomplete_use_default_cr`      | 1             | 是否使用默认回车的事件绑定                                  |

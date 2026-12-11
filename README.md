@@ -70,9 +70,9 @@ vim.g.easycomplete_tabnine_enable = 1
 vim.g.easycomplete_tabnine_suggestion = 0
 -- Using nerdfont for lsp icons, default is 0
 vim.g.easycomplete_nerd_font = 1
--- Add window border for pum, default is 1 (for nvim 0.11 or higher)
+-- Add window border for pum, default is 0 (for nvim 0.11 or higher)
 vim.g.easycomplete_winborder = 1
--- Pmenu format, default is {"abbr", "kind", "menu"}
+-- Pmenu format, default is {"kind", "abbr", "menu"}
 vim.g.easycomplete_pum_format = {"kind", "abbr", "menu"}
 -- Useful keymap
 vim.keymap.set('n', 'gr', ':EasyCompleteReference<CR>')
@@ -112,9 +112,9 @@ let g:easycomplete_tabnine_enable = 1
 let g:easycomplete_tabnine_suggestion = 0
 " Using nerdfont for lsp icons, default is 0
 let g:easycomplete_nerd_font = 1
-" Add window border for pum, default is 1 (for nvim 0.11 or higher)
+" Add window border for pum, default is 0 (for nvim 0.11 or higher)
 let g:easycomplete_winborder = 1
-" Pmenu format, default is ["abbr", "kind", "menu"]
+" Pmenu format, default is ["kind", "abbr", "menu"]
 let g:easycomplete_pum_format = ["kind", "abbr", "menu"]
 " Useful keymap
 noremap gr :EasyCompleteReference<CR>
@@ -208,13 +208,13 @@ Global configurations:
 | `g:easycomplete_diagnostics_enable`  | 1             | Enable diagnostics                                            |
 | `g:easycomplete_signature_enable`    | 1             | Enable signature                                              |
 | `g:easycomplete_diagnostics_hover`   | 1             | Gives a diagnostic prompt when the cursor holds               |
-| `g:easycomplete_winborder`           | 1             | Add window border for pum (for nvim 0.11 or higher)           |
-| `g:easycomplete_pum_border_style`    | `"rounded"`   | Pum window border style                                       |
+| `g:easycomplete_winborder`           | 0             | Add window border for pum (for nvim 0.11 or higher)           |
+| `g:easycomplete_pum_border_style`    | `"single"`    | Pum window border style                                       |
 | `g:easycomplete_info_border_style`   | `"single"`    | More info window border style                                 |
-| `g:easycomplete_ghost_text`          | 1             | Ghost text                                                    |
+| `g:easycomplete_ghost_text`          | 1 (nvim) / 0 (vim) | Ghost text                                              |
 | `g:easycomplete_pum_maxheight`       | 20            | Pum window max height                                         |
 | `g:easycomplete_pum_fix_width`       | 1             | Pum fix width or not                                          |
-| `g:easycomplete_pum_format`          | `["abbr", "kind", "menu"]`| Pmenu format                                      |
+| `g:easycomplete_pum_format`          | `["kind", "abbr", "menu"]`| Pmenu format                                      |
 | `g:easycomplete_menu_abbr`           | 0             | Show abbr(shortname) at pum `menu` position, or show fullname |
 | `g:easycomplete_custom_snippet`      | `""`          | Custom snippets path                                          |
 | `g:easycomplete_use_default_cr`      | 1             | enable or disable default cr action                           |
